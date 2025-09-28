@@ -1,0 +1,52 @@
+About Section: Our Story Born in the highlands of Morocco, African Coffee Hub is 
+more than a coffee brand - it's a story rooted in soil, heritage, and passion. We 
+collaborate with Amazigh farmers in remote villages, cultivating rare Arabica varietals at 
+high altitudes under forest shade. Every bean tells a story of sustainability, community 
+empowerment, and Moroccan terroir. From handpicking to sun-drying, our process 
+honors traditional practices while meeting specialty standards.
+///////////////////////////////////////////////////////////////////////////////////////// 
+Header Navigation : 
+Les parties de notre site sont : 'Our Story', 'Products', 'Sustainability', 'Contact'. Si tu 
+cliques sur l'une d'elles, tu seras mene a cette partie du site.
+///////////////////////////////////////////////////////////////////////////////////////// 
+Hero Section Discover :the unique taste of high-altitude green coffee, ethically 
+sourced from the heart of the Moroccan Atlas Mountains. 
+////////////////////////////////////////////////////////////////////////////////////// 
+Our Products:
+- Atlas Green Bourbon: A rare varietal grown at 1600m in the Imlil Valley, offering a bright acidity and floral notes.
+- Toubkal Typica: Single-origin Typica beans harvested by hand on the southern slopes of Mount Toubkal.
+- Women-Grown Lot: Cultivated by women farmers in Ait Bouguemez, notes of caramel and dried apricot.
+- Forest Shade-Grown: Grown under forest canopy, with chocolatey profile and smooth finish.  
+/////////////////////////////////////////////////////////////////////////////////////////////
+Sustainability Section At African Coffee Hub: 
+sustainability is at the heart of everything we do. We promote eco-friendly cultivation, 
+organic methods, fair wages, and safe conditions for farmers.  
+////////////////////////////////////////////////////////////////////////////////////////////
+FAQs 
+Q: Ou est situe African Coffee Hub ? 
+R: Dans les montagnes de l'Atlas, Maroc.  
+Q: Quel type de cafe vendez-vous ? 
+R: Arabica vert haut de gamme a haute altitude. 
+Q: Proposez-vous des echantillons ? 
+R: Oui via le bouton 'Request a Sample'.  
+Q: Vos produits sont-ils bio ?  
+R: Oui, methode biologique durable.  
+Q: Puis-je acheter votre cafe en ligne ?  
+R: Contactez-nous via la section Contact.  
+///////////////////////////////////////////////////////////////////////////////////////////////
+Informations de Contact 
+Email : contact@africancoffeehub.com T 
+elephone : +212 6 00 00 00 00  
+Adresse : Vallee d'Imlil, Maroc 
+//////////////////////////////////////////////////////////////////////////////////////
+Notre Mission & Valeurs  : 
+Relier producteurs Amazighs aux amateurs 
+de cafe dans le monde. 
+Valeurs : Nature, equite, artisanat, empowerment des femmes. Notre Processus de 
+Production- Recolte a la main- Sechage naturel au soleil- Tri manuel- Transport 
+ecologique  
+////////////////////////////////////////////////////////////////////////////////
+Navigation : 
+- Our Story -> histoire- Products -> produits- Sustainability -> engagements- Contact -> 
+formulaire Bouton 'Request a Sample' pour demander un echantillon.  
+
